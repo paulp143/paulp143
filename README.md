@@ -2,9 +2,9 @@
 
 # Hi, I'm Paul 👋
 
-### 🕹️ Game Developer & Software Engineer
+### 💻 Computer Science Student & Software Developer
 
-Building arcade simulations, custom game engines, and procedural audio systems in Python.
+Backend-leaning software engineer passionate about clean architecture, systems logic, and modern technology.
 
 [![GitHub followers](https://img.shields.io/github/followers/paulp143?label=Followers&style=for-the-badge&logo=github&color=24292e)](https://github.com/paulp143)
 [![GitHub stars](https://img.shields.io/github/stars/paulp143?label=Stars&style=for-the-badge&logo=apachespark&color=f5a623)](https://github.com/paulp143)
@@ -15,13 +15,15 @@ Building arcade simulations, custom game engines, and procedural audio systems i
 
 ### 🚀 About Me
 
-- 🔭 **Current Focus**: Architecting high-performance 2D arcade combat and simulation engines in Python (`pygame` / `pygame-ce`).
-- 🎮 **Passionate About**: Systems design, deterministic game loops, decoupled rendering & camera transforms, and procedural sound generation.
-- 💬 **Collaborations & Discussions**: Reach out through GitHub Issues or Discussions on my projects!
+- 🎓 **Background:** Computer Science student with a strong passion for software engineering, architecture, and technology.
+- ⚙️ **Engineering Focus:** Primarily focused on **Backend Development & Systems Architecture** (clean OOP, business logic, deterministic game loops, data flow), while also having hands-on experience building responsive frontends.
+- 💡 **What I enjoy:** Designing robust software architectures, diving into algorithms & simulation logic, and building scalable code from scratch.
+- 🌱 **Currently exploring:** Advanced software design patterns, performance optimization, and AI/machine learning concepts.
+- 💬 **Collaborations & Discussions:** Feel free to open an issue or start a discussion on any of my repositories!
 
 ---
 
-### 🛠️ Tech Stack & Systems
+### 🛠️ Tech Stack & Skills
 
 <div align="center">
 
@@ -35,10 +37,10 @@ Building arcade simulations, custom game engines, and procedural audio systems i
 
 </div>
 
-- **Engine Architecture**: State machines, 60 FPS fixed game loops, particle and power-up systems.
-- **Rendering & Math**: Decoupled world-space vs. screen-space coordinate systems, camera tracking, 2D physics and vector mathematics.
-- **Web Development**: Semantic HTML, responsive CSS layouts, and interactive JavaScript experiences.
-- **Audio Engineering**: Dynamic 16-channel audio mixers, procedural PCM waveform generation (44.1kHz stereo), dynamic thruster modulation.
+- **Backend & Systems (Core):** Python (OOP, clean architecture, state machines, simulation logic, algorithms).
+- **Frontend (Foundations):** Semantic HTML5, responsive CSS layouts, and interactive JavaScript for web interfaces.
+- **Simulation & Game Logic:** Deterministic loops, vector mathematics, coordinate transformations, and audio integration.
+- **Workflow & Testing:** Version control (`Git`), CI automation (`GitHub Actions`), automated unit testing (`pytest`), and virtual environments.
 
 ---
 
@@ -50,14 +52,11 @@ Building arcade simulations, custom game engines, and procedural audio systems i
 
 </div>
 
-**Eagle-1-64Bit** is a 2D top-down arcade space combat and close-air-support (CAS) game built from scratch in Python (`pygame-ce`).
+**Eagle-1-64Bit** is an arcade top-down space combat and close-air-support simulation built in Python (`pygame-ce`).
 
-- **Aerial Dogfighting & Ground Support**: Pilot *Eagle-1* across a 3000×3000 scrolling battlefield while coordinating stratagem strikes and CAS beacons for an allied ground squad.
-- **Dynamic AI Systems**: State-driven allied ground infantry, hostile Automaton troop waves, automated fabricators, and heavy boss encounters.
-- **Procedural Audio Pipeline**: Dedicated standalone procedural audio waveform synthesizer and real-time audio channel routing.
-- **Robust Tactical UI**: Multi-tab in-game manual, predictive weapon reticles, and real-time radar systems.
-
-👉 Check out the source code and gameplay mechanics: [paulp143/Eagle-1-64Bit](https://github.com/paulp143/Eagle-1-64Bit)
+- **Architecture:** Deterministic 60 FPS fixed game loops, modular component systems, and decoupled camera transforms.
+- **Core Systems:** State-driven AI behaviors, real-time tactical UI with radar tracking, and procedural audio synthesis.
+- **Live Build & Source:** [Playable Web Release & Docs](https://paulp143.github.io/Eagle-1-64Bit/) • [GitHub Repository](https://github.com/paulp143/Eagle-1-64Bit)
 
 ---
 
@@ -78,4 +77,4 @@ Building arcade simulations, custom game engines, and procedural audio systems i
 
 ### 💬 Let's Connect
 
-Feel free to open an issue or start a discussion on any of my repositories if you have questions, feedback, or ideas to share!
+Feel free to reach out, open an issue, or star a project if you find it interesting!
